@@ -13,7 +13,7 @@ A sleek, glassmorphism-style productivity dashboard that combines a live clock, 
 - **Persistent Storage** — tasks are saved in the browser using `localStorage`, so they remain after refresh
 - **Glassmorphism UI** — frosted-glass panels with animated background orbs for a modern aesthetic
 
-## 🛠️ Built With
+##  Built With
 
 - **HTML5**
 - **CSS3** (glassmorphism, animations, custom scrollbar styling)
@@ -30,7 +30,7 @@ nextgen-productivity-dashboard/
 
 
 
-## 🚀 How to Run
+##  How to Run
 
 1. Clone the repository:
 ```bash
@@ -50,16 +50,3 @@ This project uses the OMDb API for movie search. To use your own key:
    };
 ```
 
-##  Preview
-
-*(Add a screenshot of your app here once uploaded — just drag an image into your GitHub README editor)*
-
-##  Author
-
-**Kunti Sarki**
-Computer Science Student
-🔗 [GitHub](https://github.com/kuntisarki501-netizen)
-
-## About
-
-Built as a personal project to practice front-end development, API integration, and UI design with a modern glassmorphism aesthetic.
